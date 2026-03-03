@@ -1,0 +1,52 @@
+{
+  "name": "Iqra إقرا — Arabic Reading",
+  "short_name": "Iqra إقرا",
+  "description": "Learn to read Arabic from zero — letters, vowels, words, sentences. 20 minutes a day.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1B3A5C",
+  "lang": "ar",
+  "dir": "auto",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Lesson",
+      "short_name": "Lesson",
+      "description": "Start today's Arabic reading lesson",
+      "url": "./index.html?start=lesson",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Alphabet Reference",
+      "short_name": "Alphabet",
+      "description": "Browse the Arabic alphabet",
+      "url": "./index.html?start=alphabet",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

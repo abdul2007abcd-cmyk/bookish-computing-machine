@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+
+  <!-- PWA Meta -->
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+  <meta name="apple-mobile-web-app-title" content="Iqra إقرا"/>
+  <meta name="theme-color" content="#1B3A5C"/>
+  <meta name="description" content="Learn to read Arabic from zero — letters, vowels, words, sentences. 20 minutes a day."/>
+  <meta name="application-name" content="Iqra إقرا"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Iqra إقرا — Learn Arabic Reading"/>
+  <meta property="og:description" content="Learn to read Arabic from zero — letters, vowels, words, sentences. 20 min a day."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="./icons/icon-512.png"/>
+
+  <!-- Icons -->
+  <link rel="manifest" href="./manifest.json"/>
+  <link rel="icon" type="image/x-icon" href="./favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png"/>
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"/>
+
+  <title>Iqra إقرا — Arabic Reading App</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body>
+
+  <!-- Phone shell -->
+  <div class="phone">
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+      <span class="status-time" id="status-clock">9:41</span>
+      <span class="app-brand">إقرا <span>Iqra</span></span>
+      <span class="status-icons">● ● ●</span>
+    </div>
+
+    <!-- Screen Content (rendered by JS) -->
+    <div class="screen-wrap" id="screen-wrap">
+      <!-- Loading state -->
+      <div class="screen" style="justify-content:center;align-items:center;min-height:500px">
+        <div style="text-align:center">
+          <div style="font-family:'Noto Naskh Arabic',serif;font-size:64px;color:#1B3A5C;margin-bottom:16px">إقرا</div>
+          <div style="color:#7A8499;font-size:14px">Loading…</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" id="bottom-nav">
+      <div class="nav-tab active" data-nav="home" onclick="navigate('home')">
+        <div class="nav-icon">⌂</div>
+        <div class="nav-label">Home</div>
+      </div>
+      <div class="nav-tab" data-nav="alphabet" onclick="navigate('alphabet')">
+        <div class="nav-icon" style="font-family:'Noto Naskh Arabic',serif">أ</div>
+        <div class="nav-label">Letters</div>
+      </div>
+      <div class="nav-tab" data-nav="harakat" onclick="navigate('harakat')">
+        <div class="nav-icon">◌</div>
+        <div class="nav-label">Vowels</div>
+      </div>
+      <div class="nav-tab" data-nav="progress" onclick="navigate('progress')">
+        <div class="nav-icon">◉</div>
+        <div class="nav-label">Progress</div>
+      </div>
+    </nav>
+
+  </div><!-- /phone -->
+
+  <!-- Offline Toast -->
+  <div class="offline-toast" id="offline-toast"></div>
+
+  <!-- Scripts — order matters -->
+  <script src="./js/data.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/render.js"></script>
+  <script src="./js/eod.js"></script>
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
